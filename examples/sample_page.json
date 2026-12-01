@@ -1,0 +1,6 @@
+{"objects": [
+  {"name": "Sample A (invented)", "sale_price": 30000, "suggested_price": 110000, "stock": 40, "variations": []},
+  {"name": "Sample B (invented)", "sale_price": 90000, "suggested_price": 150000, "stock": 12, "variations": []},
+  {"name": "Sample C (invented)", "sale_price": 20000, "suggested_price": 60000, "stock": 0, "variations": [{"stock": 5}]},
+  {"name": "Sample D (invented)", "sale_price": 15000, "suggested_price": 40000, "stock": 0, "variations": []}
+]}
